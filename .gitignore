@@ -2,3 +2,6 @@
 kit-boas-vindas-*.html
 kit-boas-vindas-*.pdf
 videos/
+
+# Snapshot de memória pessoal (dados pessoais e do time): não versionar
+memoria-*.md
